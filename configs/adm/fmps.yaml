@@ -1,0 +1,59 @@
+defaults:
+  - _self_
+  - wandb: wandb
+  - data: butterflies
+  - model: unet
+  
+
+eval_unconditional: true
+
+seed: 2
+train: true
+model_save_dir: ./blob/models # /blobstorage/fmps/models  # Can specify a path to save the model which is not uploaded to wandb
+
+
+scheduler:
+  name: eulerflow
+  num_train_timesteps: 1000
+  num_inference_steps: 50
+  clip_sample: false
+  # minibatch_ot_sampler: exact
+
+
+trainer:
+  # Args
+  total_train_steps: 5000
+  pretrain_steps: 0
+  train_batch_size: 32 # 64
+  timesteps_mode: uniform  # Options: 'uniform', 'logistic_gaussian' (better for fine details)
+  eval_batch_size: 32  # how many images to sample during evaluationn
+  num_workers: 0
+  n_samples_for_metrics: 100
+  ema_decay: 0.9999
+
+  # Regularization
+  jac_reg: 0.0
+  spectral_reg: 0.0
+  
+  optimizer:
+    name: AdamW
+    args:
+      lr: 1.0e-4
+      weight_decay: 1.0e-2
+      amsgrad: False  # True
+
+  lr_scheduler:  
+    name: cosine-warmup
+    args:
+      num_warmup_steps: 10000 # 500
+
+  # Evaluation
+  sample_image_freq: 200
+  save_model_freq: 10000
+  log_metrics_freq: 1000
+  log_grad_freq: 10000
+  fid: false
+
+  # Unused args
+  gradient_accumulation_steps: 1
+  mixed_precision: "no"  # `no` for float32, `fp16` for automatic mixed precision

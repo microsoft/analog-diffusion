@@ -1,0 +1,13 @@
+# 2 layer model
+layer_order: null
+architecture:
+    - Linear:
+        in_features: 2
+        out_features: 46
+        bias: True
+    - Tanh: null
+    - Linear:
+        in_features: 46
+        out_features: 2
+        bias: True
+    - Tanh: null

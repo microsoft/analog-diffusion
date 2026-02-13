@@ -1,0 +1,21 @@
+# Anderson fixed-point solver, arguments:
+
+# max_iter (int, optional) – Maximum number of iterations. Default: 50.
+# tol (float, optional) – Tolerance for stopping criteria. Default: 1e-3.
+# stop_mode (str, optional) – Stopping criterion. Can be ‘abs’ for absolute or ‘rel’ for relative. Default: ‘abs’.
+# indexing (None or list, optional) – Indices for which to store and return solutions. If None, solutions are not stored. Default: None.
+# m (int, optional) – Maximum number of stored residuals in Anderson mixing. Default: 6.
+# lam (float, optional) – Regularization parameter in Anderson mixing. Default: 1e-4.
+# tau (float, optional) – Damping factor. It is used to control the step size in the direction of the solution. Default: 1.0.
+# return_final (bool, optional) – If True, returns the final solution instead of the one with smallest residual. Default: False.
+
+name: anderson
+args:
+  max_iter: 50
+  tol: 0.001  
+  stop_mode: abs  
+  indexing: null  
+  m: 6  
+  lam: 0.0001  
+  tau: 1.0  
+  return_final: False 

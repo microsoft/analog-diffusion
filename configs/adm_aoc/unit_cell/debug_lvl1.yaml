@@ -1,0 +1,9 @@
+# Torch model (no DT) that simulates DT (1 layer block matrix with weird tanh scalings)
+# This should be almost like the DT move to lvl0 afterwards.
+
+name: SequentialAsBlockmatrix
+matrix_structure: null # Will be set by hydra
+args:
+  tanh_before_matmul: true
+  init_scale: 100.0
+  scale_tanh_like_aoc: True

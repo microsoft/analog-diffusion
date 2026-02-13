@@ -1,0 +1,3 @@
+dataset_name: imagenet
+data_dir: /blobstorage/fmps/datasets/imagenet
+img_width: 32

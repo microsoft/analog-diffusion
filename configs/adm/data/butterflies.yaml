@@ -1,0 +1,4 @@
+dataset_name: butterflies
+data_dir: ./blob/datasets/butterflies
+img_width: 128
+latent: False

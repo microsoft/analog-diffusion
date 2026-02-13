@@ -1,0 +1,3 @@
+dataset_name: ffhq
+data_dir: /blobstorage/fmps/datasets/ffhq
+img_width: 128

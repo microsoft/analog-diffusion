@@ -1,0 +1,4 @@
+dataset_name: letter_C
+n_sample: 50000
+outer_radius: 1.6
+inner_radius: 1.3

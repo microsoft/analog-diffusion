@@ -1,0 +1,10 @@
+
+
+forward_operator:
+  name: blur_gaussian
+  kernel_size: 10
+  blur_std: 5
+
+num_test_images: 10
+measurement_noise_std: 0.1
+

@@ -1,0 +1,10 @@
+name: UNet2DModel
+
+layers_per_block: 2  # how many ResNet layers to use per UNet block
+block_out_channels: [128, 256, 512]  # the number of output channels for each UNet block
+down_block_types: ["DownBlock2D","AttnDownBlock2D", "DownBlock2D"]  # 'DownBlock2D' is a regular ResNet downsampling block; 'AttnDownBlock2D' is a ResNet downsampling block with spatial self-attention
+up_block_types: ["UpBlock2D", "AttnUpBlock2D", "UpBlock2D"]
+
+latent_shape: [4, 16, 16]
+vae_path: "stabilityai/sd-vae-ft-mse"
+latent_scaling: 0.18215  

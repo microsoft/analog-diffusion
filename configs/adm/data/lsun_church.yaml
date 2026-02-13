@@ -1,0 +1,4 @@
+# use https://huggingface.co/datasets/tglcourse/lsun_church_train
+dataset_name: lsun_church
+data_dir: ./data
+img_width: 128  # smaller side is 256 in the original dataset

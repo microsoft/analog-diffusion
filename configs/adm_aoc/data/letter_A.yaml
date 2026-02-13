@@ -1,0 +1,4 @@
+dataset_name: letter_A
+n_sample: 50000
+bar_thickness: 0.2
+height: 3

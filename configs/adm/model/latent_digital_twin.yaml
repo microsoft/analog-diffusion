@@ -1,0 +1,6 @@
+name: DigitalTwin
+hidden_units: [1024, 1024, 1024]
+
+latent_shape: [4, 16, 16]
+vae_path: "stabilityai/sd-vae-ft-mse"
+latent_scaling: 0.18215  

@@ -1,0 +1,3 @@
+dataset_name: celeba_hq
+data_dir: /blobstorage/fmps/datasets/celeba-hq
+img_width: 256  # up to 1024 possiblep

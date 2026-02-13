@@ -1,0 +1,35 @@
+defaults:
+  - _self_
+  - wandb: wandb
+  - fp_solver: broyden
+  - task: null
+
+seed: 2
+train: false
+eval_unconditional: true
+
+# data: null # You can overwrite the data and use a model trained on some dataset to evaluate on a different one
+# task: superres  # specify a task to evaluate on, e.g. inpainting_centered, superres, etc.
+
+task: null
+
+scheduler:
+  name: eulerflow # crank-nicolson
+  num_train_timesteps: 1000
+  num_inference_steps: 30
+  clip_sample: false
+  minibatch_ot_sampler: exact
+  
+  fp_solver: null # Gets filled with the higher level fp_solver config in run_fmps.py
+
+solver:
+  name: dps
+  args:
+    n_step_predict_original_sample: 1
+
+  likelihood_step_scheduler:
+    name: constant
+    step_size: 100.0
+  
+  num_inference_steps: 20
+  batch_size: 10

@@ -1,0 +1,8 @@
+# 1 layer model
+layer_order: null
+architecture:
+    - Linear:
+        in_features: 48
+        out_features: 48
+        bias: True
+    - Tanh: null

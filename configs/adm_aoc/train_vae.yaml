@@ -1,0 +1,36 @@
+
+defaults:
+  - _self_
+  - wandb: wandb
+
+seed: 2
+
+data:
+  dataset_name: mnist
+  n_sample: 60000
+  
+model: 
+  name: VAE_conv
+  z_dim: 10  
+  out_channels: 
+    - 32
+    - 64
+    - 128
+  resnet: True
+  n_blocks_per_res: 2
+  num_conv_layers_per_block: 3
+  
+trainer: 
+  lr: 0.001  # Adam default
+  beta: 0.000001  # 0.001
+  num_epochs: 20  # 20
+  weight_decay: 0.
+  batch_size: 128
+  lr_warmup_steps: 100
+  clip_grad_norm: 10000000
+  log_recons_every_iters: 2000
+  log_samples_every_iters: 2000
+  train_log_every_iters: 50
+  n_reconstructions: 100
+  n_samples: 100
+  num_workers: 2

@@ -1,0 +1,7 @@
+# choose from ["DiT-XL/2", "DiT-XL/4", "DiT-XL/8", "DiT-L/2", "DiT-L/4", "DiT-L/8", "DiT-B/2", "DiT-B/4", "DiT-B/8", "DiT-S/2", "DiT-S/4", "DiT-S/8"]
+# which are predefined in models/aocflow/models/dit.py
+name: DiT-S/2   
+
+latent_shape: [4, 16, 16]
+vae_path: "stabilityai/sd-vae-ft-mse"
+latent_scaling: 0.18215  
