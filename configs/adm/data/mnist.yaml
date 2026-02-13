@@ -1,0 +1,3 @@
+dataset_name: mnist
+img_width: 32 
+data_dir: ./data/

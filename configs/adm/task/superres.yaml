@@ -1,0 +1,7 @@
+
+forward_operator:
+  name: superres
+  ratio: 4
+
+num_test_images: 10
+measurement_noise_std: 0.1

@@ -1,0 +1,19 @@
+# Broyden fixed-point solver  arguments:
+
+# max_iter (int, optional) – The maximum number of iterations. Default: 50.
+# tol (float, optional) – The convergence criterion. Default: 1e-3.
+# stop_mode (str, optional) – The stopping criterion. Can be either ‘abs’ or ‘rel’. Default: ‘abs’.
+# indexing (list, optional) – List of iteration indices at which to store the solution. Default: None.
+# LBFGS_thres (int, optional) – The max_iter for the limited memory BFGS method. None for storing all. Default: None.
+# ls (bool, optional) – If True, perform a line search at each step. Default: False.
+# return_final (bool, optional) – If True, returns the final solution instead of the one with smallest residual. Default: False.
+
+name: broyden
+args:
+  max_iter: 50  
+  tol: 0.001  
+  stop_mode: abs  
+  indexing: null  
+  LBFGS_thres: null  
+  ls: False  
+  return_final: False

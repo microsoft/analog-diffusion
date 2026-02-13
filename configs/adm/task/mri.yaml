@@ -1,0 +1,7 @@
+
+forward_operator:
+  name: mri
+  R: 4
+
+measurement_noise_std: 0.0
+num_test_images: 10

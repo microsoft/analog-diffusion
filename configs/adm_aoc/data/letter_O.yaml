@@ -1,0 +1,3 @@
+dataset_name: letter_O
+n_sample: 50000
+outer_radius: 1.6

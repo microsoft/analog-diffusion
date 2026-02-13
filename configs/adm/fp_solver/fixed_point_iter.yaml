@@ -1,0 +1,17 @@
+# Finds fixed-point by standard self-iterations, arguments:
+
+# max_iter (int) – The maximum number of iterations. Default: 50.
+# tol (float) – The convergence criterion. Default: 1e-3.
+# stop_mode (str) – The stopping criterion. Can be either ‘abs’ or ‘rel’. Default: ‘abs’.
+# indexing (list) – List of iteration indices at which to store the solution. Default: None.
+# tau (float) – Damping factor. It is used to control the step size in the direction of the solution. Default: 1.0.
+# return_final (bool) – If True, run all steps and returns the final solution instead of the one with smallest residual. Default: False.
+
+name: fixed_point_iter
+args:
+  max_iter: 50 
+  tol: 0.001
+  stop_mode: abs
+  indexing: None
+  tau: 1.0
+  return_final: False

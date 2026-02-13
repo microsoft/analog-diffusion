@@ -1,0 +1,91 @@
+# ImplicitFlow model. Trains as multi-layer but evaluates as FP model.
+# Example run: https://microsoft-research.wandb.io/inverse_problems/aocflow_heiner_debug/runs/089mz7vl/workspace?nw=nwuserhkremer
+
+defaults:
+  - _self_
+  - wandb: wandb
+  - matrix_structure: 4layer
+  - unit_cell: aoc_dt
+
+seed: 2
+train: true
+export: true
+model_save_dir: null # Can specify a path to save the model which is not uploaded to wandb
+
+data:
+  dataset_name: moons
+  n_sample: 50000
+
+scheduler:
+  name: eulerflow-merged-implicit
+  num_train_timesteps: 1000
+  num_inference_steps: 4
+  clip_sample: false
+  euler_selfiters: 50 # 50
+  minibatch_ot_sampler: exact
+
+model:
+  name: DigitalTwinWeightTied
+  self_iters: auto
+  xavier_init: true
+  unit_cell: null
+  aoc_dim: 48
+  symmetric_matrix: False
+  time_embedding: learned  # 'learned' or 'ones' or 'embedding' or 'debug'
+
+  analog_noise_std: null
+  input_projection: null
+  output_projection: null
+
+  # Scaling hyperparams
+  input_scale_init: 0.4  # 0.25 # 2.0 * 0.24 
+  train_input_scale: True
+  output_scale_init: 10.0  # 2 * 4.2
+  train_output_scale: True
+  tanh_offset: 0.0
+
+trainer:
+  # Args
+  total_train_steps: 20000
+  pretrain_steps: 0
+  train_batch_size: 256  # 64
+  eval_batch_size: 512  # how many images to sample during evaluationn
+    
+  # Regularization
+  jac_reg: 0.0
+  activation_reg: 0.0
+  activation_max_value: 0.5
+  deq_inj_reg: 0.0 # 1e-2
+  deq_inj_threshold: 0.6
+
+  # FM training
+  timesteps_mode: uniform
+  num_workers: 0
+
+  optimizer:
+    name: AdamW
+    args:
+      lr: 5.0e-3
+      weight_decay: 1.0e-4
+      amsgrad: False  # True
+
+  lr_scheduler:  
+    name: cosine-warmup
+    args:
+      num_warmup_steps: 500
+
+  # Evaluation
+  sample_image_freq: 1000
+  save_model_freq: 1000
+  log_metrics_freq: 1000
+  log_grad_freq: 1000
+  log_fid_freq: 0
+  num_overiterations: []
+  fid: false
+  log_tanh_count: false
+
+  # Unused args
+  gradient_accumulation_steps: 1
+  mixed_precision: "no"  # `no` for float32, `fp16` for automatic mixed precision
+
+  ema_decay: 0.995

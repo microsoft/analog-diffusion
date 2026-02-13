@@ -1,0 +1,6 @@
+
+forward_operator:
+  name: colorization
+  
+measurement_noise_std: 0.1
+num_test_images: 10

@@ -1,0 +1,7 @@
+# Centered Inpainting Task Configuration
+
+forward_operator:
+  name: inpainting_centered
+  occlusion_factor: 0.5
+measurement_noise_std: 0.1
+num_test_images: 10

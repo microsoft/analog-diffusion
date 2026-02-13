@@ -1,0 +1,4 @@
+dataset_name: afhq
+data_dir: ./blob/datasets/afhq
+img_width: 128
+latent: False

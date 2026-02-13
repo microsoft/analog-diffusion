@@ -1,0 +1,15 @@
+# Digital Twin without non-idealities
+
+name: AOCCell
+matrix_structure: null # Will be set by hydra
+args:
+  normalise_matrix: False
+  init_scale: 18.66
+  apply_weight_distortion: False
+  apply_input_efficiencies: False
+  apply_output_efficiencies: False
+  apply_pbs_crosstalk: False
+  apply_pd_crosstalk: False
+  train_pbs_crosstalk: False
+  apply_slm_darkness: False
+  scale_deq_bias_with_beta: False

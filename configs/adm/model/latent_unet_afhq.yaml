@@ -1,0 +1,11 @@
+name: UNet2DModel
+
+layers_per_block: 3  # increased from 2 for more depth
+block_out_channels: [256, 512, 512]  # doubled first level, more capacity overall
+down_block_types: ["AttnDownBlock2D", "AttnDownBlock2D", "DownBlock2D"]  # attention at 16x16 and 8x8
+up_block_types: ["UpBlock2D", "AttnUpBlock2D", "AttnUpBlock2D"]  # symmetric attention on decoder
+
+# For 128x128 images encoded by SD VAE
+latent_shape: [4, 16, 16]
+vae_path: "stabilityai/sd-vae-ft-mse"
+latent_scaling: 0.18215

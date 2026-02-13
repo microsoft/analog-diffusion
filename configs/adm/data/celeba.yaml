@@ -1,0 +1,3 @@
+dataset_name: celeba
+data_dir: ./data/
+img_width: 64  # also 128 possible (?)

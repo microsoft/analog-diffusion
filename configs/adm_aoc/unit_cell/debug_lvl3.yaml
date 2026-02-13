@@ -1,0 +1,10 @@
+# Torch model (no DT) that simulates DT (1 layer block matrix) 
+# with conventional order of matmul and tanh and no weird scalings.
+# Starting point for model development. Move to lvl1 afterwards.  
+  
+name: SequentialAsBlockmatrix
+matrix_structure: null
+args:
+  tanh_before_matmul: false
+  init_scale: 1.0
+  scale_tanh_like_aoc: False

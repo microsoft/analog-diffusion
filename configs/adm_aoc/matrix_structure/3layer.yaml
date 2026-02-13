@@ -1,0 +1,18 @@
+# 3 layer model
+layer_order: best
+architecture:
+    - Linear:
+        in_features: 2
+        out_features: 23
+        bias: True
+    - Tanh: null
+    - Linear:
+        in_features: 23
+        out_features: 23
+        bias: True
+    - Tanh: null
+    - Linear:
+        in_features: 23
+        out_features: 2
+        bias: True
+    - Tanh: null

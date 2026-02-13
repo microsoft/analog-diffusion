@@ -1,0 +1,10 @@
+name: UNet2DModel
+
+layers_per_block: 2
+block_out_channels: [128, 256, 512, 512]  # added one more level for 32x32 latents
+down_block_types: ["DownBlock2D", "AttnDownBlock2D", "AttnDownBlock2D", "AttnDownBlock2D"]
+up_block_types: ["AttnUpBlock2D", "AttnUpBlock2D", "AttnUpBlock2D", "UpBlock2D"]
+
+latent_shape: [4, 32, 32]  # changed from [4, 16, 16]
+vae_path: "stabilityai/sd-vae-ft-mse"
+latent_scaling: 0.18215

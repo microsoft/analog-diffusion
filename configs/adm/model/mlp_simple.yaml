@@ -1,0 +1,22 @@
+name: Sequential
+architecture:
+  - Linear:
+        in_features: 3  # Problem dim + 1 for time
+        out_features: 8
+        bias: True
+  - Tanh: null
+  - Linear:
+      in_features: 8
+      out_features: 30
+      bias: True
+  - Tanh: null
+  - Linear:
+      in_features: 30
+      out_features: 8
+      bias: True
+  - Tanh: null
+  - Linear:
+      in_features: 8
+      out_features: 2
+      bias: True
+  - Tanh: null

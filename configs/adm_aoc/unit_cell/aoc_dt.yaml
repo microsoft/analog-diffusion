@@ -1,0 +1,17 @@
+# Digital twin with all non-idealities (final goal)
+
+name: AOCCell
+matrix_structure: null # Set separately
+args:
+  normalise_matrix: False
+  init_scale: 104.91 #63.0 # 104.91 # 81.31  # 240.0 # 6.94
+  apply_weight_distortion: True
+  apply_input_efficiencies: True
+  apply_output_efficiencies: True
+  apply_pbs_crosstalk: False
+  apply_pd_crosstalk: True
+  apply_slm_darkness: True
+  scale_deq_bias_with_beta: False
+  hardware_parameters: adm/models/aoc/digital_twin/configs/August_2025_closed_a08.yaml
+  scale_deq_inj_clipping_train: 2.0
+  new_closed_loop_correction: False

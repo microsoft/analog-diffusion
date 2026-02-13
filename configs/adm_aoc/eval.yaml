@@ -1,0 +1,10 @@
+# Loads trained model and evaluates it with run_aocflow.py.
+# Need to specify run id and restore step.
+# Command: `python run_aocflow.py wandb.id=<id> wandb.restore_step=<step>`
+
+defaults:
+  - _self_
+  - wandb: wandb
+
+train: false
+export: true

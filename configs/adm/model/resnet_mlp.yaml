@@ -1,0 +1,11 @@
+name: ResnetMLP
+
+model_dim: 2048
+depth: 8
+time_embed_dim: 256
+mlp_hidden_factor: 4.0
+digital_twin: True
+
+latent_shape: [4, 16, 16]
+vae_path: "stabilityai/sd-vae-ft-mse"
+latent_scaling: 0.18215

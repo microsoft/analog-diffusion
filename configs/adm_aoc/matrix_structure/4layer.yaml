@@ -1,0 +1,24 @@
+# 4 layer model
+layer_order: 17 # 17 -> output indices [15, 16] # best # [1, 2, 0, 3]
+type: feedback
+architecture:
+    - Linear:
+        in_features: 2
+        out_features: 15
+        bias: True
+    - Tanh: null
+    - Linear:
+        in_features: 15
+        out_features: 16
+        bias: True
+    - Tanh: null
+    - Linear:
+        in_features: 16
+        out_features: 15
+        bias: True
+    - Tanh: null
+    - Linear:
+        in_features: 15
+        out_features: 2
+        bias: True
+    - Tanh: null

@@ -1,0 +1,4 @@
+dataset_name: oxford_flowers
+data_dir: ./blob/datasets/oxford_flowers
+img_width: 128
+latent: False
