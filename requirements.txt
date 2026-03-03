@@ -1,0 +1,56 @@
+# PyTorch ecosystem
+torch
+torchvision
+torchaudio
+
+# ML & Data Science
+scikit-learn
+scipy
+pandas
+numpy
+h5py
+timm
+pot
+
+# Configuration & Logging
+omegaconf
+hydra-core
+tensorboard
+pyaml
+tqdm
+
+# Development tools
+jupyter
+black
+mypy
+pylint
+pytest
+pre-commit
+
+# Diffusion & ML utilities
+diffusers
+accelerate
+datasets
+transformers
+
+# Visualization & Metrics
+seaborn
+einops
+torchmetrics
+torchmetrics[image]
+torcheval
+wandb
+
+# Image processing
+imageio
+scikit-image
+
+# Azure & MLflow
+azureml-mlflow
+artifacts-keyring
+
+# Other
+torchdeq
+kagglehub
+sentencepiece 
+protobuf

@@ -5,11 +5,11 @@
 
 This repository contains code to reproduce and expand on the results presented in our paper.
 There are two independent subrepos:
-- `adm_lean`: A minimalistic implementation of ADMs to help understand the method as well as to reproduce and build on our large scale experiments
+- `adm_lean`: A minimalistic implementation of ADMs to easily reproduce and build on our large scale experiments
 - `adm`: A more comprehensive codebase containing all experiments (hardware, latent + hardware & large scale) using wandb, hydra, `diffusers`-style diffusion schedulers/pipelines
 
 ## Dependencies
-The dependencies are listed in requirements.txt, create a virtual environment and install them via
+The dependencies are listed in `requirements.txt`, create a virtual environment and install them via
 ```bash
 pip install -r requirements.txt
 ```
